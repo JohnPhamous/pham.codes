@@ -138,7 +138,7 @@ const Home: NextPage<HomeProps> = () => {
 
       <p className="animate-textFade text-pretty">
         {themeMode === 'default' && (
-          <TextBackground text="million, paper, adaline, scalar, replit, spencer agent, puma browser, wander, ssi, general intelligence company, the context company, aside, martini, regbase, absurd, executor, polar, creature, mecha, vakna, polylane & proto." />
+          <TextBackground text="million, paper, adaline, scalar, spencer agent, wander, ssi, general intelligence company, aside, martini, regbase, absurd, executor, polar, creature, mecha, polylane & proto." />
         )}
         <a href="https://million.dev/" target="_blank">
           million
@@ -156,16 +156,8 @@ const Home: NextPage<HomeProps> = () => {
           scalar
         </a>
         ,{' '}
-        <a href="https://replit.com/" target="_blank">
-          replit
-        </a>
-        ,{' '}
         <a href="https://spenceragent.com/" target="_blank">
           spencer agent
-        </a>
-        ,{' '}
-        <a href="https://www.pumabrowser.com/" target="_blank">
-          puma browser
         </a>
         ,{' '}
         <a href="https://www.wander.com/" target="_blank">
@@ -178,10 +170,6 @@ const Home: NextPage<HomeProps> = () => {
         ,{' '}
         <a href="https://www.generalintelligencecompany.com/" target="_blank">
           general intelligence company
-        </a>
-        ,{' '}
-        <a href="https://www.thecontext.company/" target="_blank">
-          the context company
         </a>
         ,{' '}
         <a href="https://asidehq.com/" target="_blank">
@@ -214,10 +202,6 @@ const Home: NextPage<HomeProps> = () => {
         ,{' '}
         <a href="https://mechacorp.ai/" target="_blank">
           mecha
-        </a>
-        ,{' '}
-        <a href="https://vakna.com/" target="_blank">
-          vakna
         </a>
         ,{' '}
         <a href="https://polylane.com/" target="_blank">
